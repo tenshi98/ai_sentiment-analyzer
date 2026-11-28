@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Análisis de sentimientos asistido por IA local (DeepSeek).">
+    <title>AI Sentiment Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <h1>AI Sentiment Analysis</h1>
+        <p class="subtitle">Análisis de sentimientos asistido por IA local (DeepSeek).</p>
+
+        <form id="app-form">
+        <div class="field">
+            <label for="text">Texto</label>
+            <textarea id="text" name="text" placeholder="Escribe la frase o reseña que quieres analizar..." required></textarea>
+        </div>
+        <div class="field">
+            <label for="language">Idioma</label>
+            <input type="text" id="language" name="language" value="English" placeholder="English">
+        </div>
+            <button type="submit" id="submit-button">Enviar</button>
+        </form>
+
+        <h2>Resultado</h2>
+        <pre id="output">El resultado aparecerá aquí...</pre>
+    </main>
+
+    <script src="/static/script.js" defer></script>
+</body>
+</html>
